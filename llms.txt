@@ -1,0 +1,26 @@
+# Rowan & Reed
+
+> Landscape design, installation and year-round yard care across the Portland metro. One team from the first sketch to the last clipped hedge. This is a BuildrWeb concept demo, so contact details below are placeholders.
+
+Rowan & Reed is based at 5600 Barn Lane, Portland, OR 97219. Phone: (503) 555-0189. Opening hours: Mon to Fri 8am to 5:30pm, Sat 9am to 1pm. Areas served: Portland, Lake Oswego, Beaverton, West Linn, Tigard.
+
+## Pages
+- [Home](https://garden-design.buildrweb.com/): overview of Rowan & Reed, services, reviews, common questions and the contact form
+- [What we do](https://garden-design.buildrweb.com/#work): Landscape design, hedging and planting, lawns and seasonal care
+- [Your yard, all year](https://garden-design.buildrweb.com/#year): What we do in spring, summer, fall and winter
+- [Questions](https://garden-design.buildrweb.com/#faq): Design and build, project length and year-round work
+
+## Services
+- Landscape design
+- Landscape installation
+- Hedging and planting
+- Lawns and sod
+- Seasonal yard care
+
+## Common questions
+- Do you do design and build, or design only? Both. You can have us design the yard and build it, or take the plan and have someone else do the work. Most clients keep us on for the build.
+- How long does a project take? A yard refresh can take a week or two. A full redesign with new hardscaping and planting typically runs four to eight weeks, depending on size and the weather.
+- Do you work all year? Yes. Many jobs are best done in fall and winter, and our care visits run through every season.
+
+## Optional
+- [Robots](https://garden-design.buildrweb.com/robots.txt)
